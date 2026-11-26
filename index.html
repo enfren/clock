@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Clock</title>
+</head>
+<body>
+  <div id="clock"></div>
+  <script>
+    setInterval(() => {
+      document.getElementById('clock').textContent = new Date().toLocaleString();
+    }, 1000);
+  </script>
+</body>
+</html>   
